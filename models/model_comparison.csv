@@ -1,0 +1,4 @@
+Model,Accuracy,ROC_AUC,Filename
+Linear SVM,0.7886178861788617,0.7575581395348838,models\svm_linear.pkl
+RBF SVM,0.7886178861788617,0.7127906976744186,models\svm_rbf.pkl
+Polynomial SVM,0.7804878048780488,0.6938953488372093,models\svm_polynomial.pkl

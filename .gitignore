@@ -1,0 +1,22 @@
+# Environment
+env/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Streamlit config (optional, but usually local config)
+# keeping .streamlit/config.toml is checking in the theme, which is good.
+
+# IDE
+.vscode/
+.idea/
+
+# Large Data (Optional, user wants real data project)
+# Keeping csv for now as it makes the repo runnable.
+
+# OS
+.DS_Store
+Thumbs.db
